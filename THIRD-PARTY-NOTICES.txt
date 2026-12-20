@@ -1,0 +1,13 @@
+Vice Sportsbook - third-party notices
+
+Font
+  The text in scripts/vice_sportsbook/atlas.png is drawn with DM Sans,
+  Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts).
+  DM Sans is licensed under the SIL Open Font License, Version 1.1:
+  https://openfontlicense.org
+
+Logos and names
+  All leagues, teams, players, horses, crests, silks and logos in this mod are
+  fictional and original. They are not affiliated with any real league or club.
+
+Built for VISE (VI Script Extender) by letilav0: https://github.com/letilav0/VISE
