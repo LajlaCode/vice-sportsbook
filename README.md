@@ -17,6 +17,8 @@ Matches play out live (scores, quarters and clock, sets, overs, race positions).
 
 Bets, history and the league clock are kept in your **story save**. Loading an older save rewinds the sportsbook along with your money.
 
+**[Download the latest release](https://github.com/LajlaCode/vice-sportsbook/releases/latest)**
+
 ## Install
 
 1. Close the game.
