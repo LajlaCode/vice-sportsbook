@@ -21,13 +21,13 @@
 --
 -- Controls (phone app):
 --   Up / Down        move              Left / Right   pick odds / change a value / sport
---   Enter / A        select            Backspace / B  back / close
+--   Enter / A        select            Backspace / Ctrl / B  back / close
 --   Q / E, LB / RB   Matches, My bets and History tabs
 --   F7               open or close the app while the phone is out
 
 local GameUI = require("game_ui")
 
-local VERSION = "2.1.1"
+local VERSION = "2.1.2"
 local SAVE_NAME = "Vice Sportsbook"
 local WALLET = 0x545AA73A -- PATHSET_PLAYER_CURRENCY_BANK (BuckMe; stakes and winnings)
 
@@ -1857,7 +1857,9 @@ local function ui_input()
     end
     local up, down = pressed("UP", "DPAD_UP"), pressed("DOWN", "DPAD_DOWN")
     local left, right = pressed("LEFT", "DPAD_LEFT"), pressed("RIGHT", "DPAD_RIGHT")
-    local accept, back = pressed("ENTER", "A"), pressed("BACKSPACE", "B")
+    local accept = pressed("ENTER", "A")
+    -- Back: Backspace, Ctrl (the phone's own back key on keyboard) or B
+    local back = pressed("BACKSPACE", "B") or vise.input.just_pressed("CONTROL")
     local tab_l, tab_r = pressed("Q", "LB"), pressed("E", "RB")
 
     if tab_l or tab_r then
@@ -2391,7 +2393,7 @@ local function paint_slip()
         text(SW / 2, y, fit(ui.flash :: string, "bold", 22, SW - 60), "bold", 22,
             if ui.flash_good then C.accent else C.red, "center")
     end
-    footer("Up/Down move   ·   Left/Right change   ·   A confirm   ·   B back")
+    footer("Up/Down move   ·   Left/Right change   ·   A confirm   ·   Ctrl/B back")
 end
 
 local function bet_logos(m: Match, b: Bet, x: number, y: number)

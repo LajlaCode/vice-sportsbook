@@ -30,7 +30,7 @@ Bets, history and the league clock are kept in your **story save**. Loading an o
 4. Check that `scripts/lib/phone_app.luau` and `scripts/lib/game_ui.luau` exist. They ship with the VISE runner bundle. If they're missing, copy them from the VISE repository's `scripts/lib/` folder.
 5. Start Story Mode and open **Sportsbook** on the phone. With the phone out, **F7** also opens and closes it.
 
-`vise.log` should show `[Sportsbook] Vice Sportsbook 2.1.1 loaded` and, once the phone has been opened, `phone tile registered`.
+`vise.log` should show `[Sportsbook] Vice Sportsbook 2.1.2 loaded` and, once the phone has been opened, `phone tile registered`.
 
 ## Controls
 
@@ -40,7 +40,7 @@ Bets, history and the league clock are kept in your **story save**. Loading an o
 | Change sport (sport bar), odds, market, pick or stake | ← → | D-pad ← → |
 | Matches, My bets, History tabs | Q / E | LB / RB |
 | Select / place bet / cancel an open bet | Enter | A |
-| Back / close | Backspace | B |
+| Back / close | Backspace or Ctrl | B |
 | Open or close (phone out) | F7 | — |
 
 ## Limits
