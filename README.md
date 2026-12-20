@@ -54,3 +54,7 @@ Bets, history and the league clock are kept in your **story save**. Loading an o
 With the game closed, delete `scripts/vice_sportsbook.luau` and the `scripts/vice_sportsbook` folder.
 
 All teams, leagues and odds are fictional. Bets use in-game money only.
+
+## License
+
+Vice Sportsbook is released under the [MIT License](LICENSE). The DM Sans font drawn into the app's picture is under the SIL Open Font License; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
