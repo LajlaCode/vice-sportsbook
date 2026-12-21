@@ -28,9 +28,9 @@ Bets, history and the league clock are kept in your **story save**. Loading an o
    - `scripts/vice_sportsbook/atlas.png` (font: DM Sans, SIL Open Font License; club crests)
 3. Optional: set `enable_overlay = true` in `vise.ini` to see the win/loss pop-ups at the top of the screen. The app itself draws on the phone without it.
 4. Check that `scripts/lib/phone_app.luau` and `scripts/lib/game_ui.luau` exist. They ship with the VISE runner bundle. If they're missing, copy them from the VISE repository's `scripts/lib/` folder.
-5. Start Story Mode and open **Sportsbook** on the phone. With the phone out, **F7** also opens and closes it.
+5. Start Story Mode and open **Sportsbook** on the phone.
 
-`vise.log` should show `[Sportsbook] Vice Sportsbook 2.1.2 loaded` and, once the phone has been opened, `phone tile registered`.
+`vise.log` should show `[Sportsbook] Vice Sportsbook 2.1.3 loaded` and, once the phone has been opened, `phone tile registered`.
 
 ## Controls
 
@@ -41,7 +41,6 @@ Bets, history and the league clock are kept in your **story save**. Loading an o
 | Matches, My bets, History tabs | Q / E | LB / RB |
 | Select / place bet / cancel an open bet | Enter | A |
 | Back / close | Backspace or Ctrl | B |
-| Open or close (phone out) | F7 | — |
 
 ## Limits
 

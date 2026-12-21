@@ -23,11 +23,10 @@
 --   Up / Down        move              Left / Right   pick odds / change a value / sport
 --   Enter / A        select            Backspace / Ctrl / B  back / close
 --   Q / E, LB / RB   Matches, My bets and History tabs
---   F7               open or close the app while the phone is out
 
 local GameUI = require("game_ui")
 
-local VERSION = "2.1.2"
+local VERSION = "2.1.3"
 local SAVE_NAME = "Vice Sportsbook"
 local WALLET = 0x545AA73A -- PATHSET_PLAYER_CURRENCY_BANK (BuckMe; stakes and winnings)
 
@@ -2748,16 +2747,7 @@ vise.on_tick(function(dt: number)
         persist()
     end
 
-    -- input and app lifetime
-    if vise.input.just_pressed("F7") then
-        if ui.open then
-            ui_close()
-        elseif type(vise.gameui) == "table" and vise.gameui.phone.is_open() then
-            ui_open("home")
-        else
-            notify("Take out your phone to open the Sportsbook", false)
-        end
-    end
+    -- app lifetime: it opens from its phone tile and closes with the phone
     local phone_open = type(vise.gameui) == "table" and vise.gameui.phone.is_open()
     if phone_was_open and not phone_open then
         ui_close() -- the phone was put away
